@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>NavBar</title>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"> </script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"> </script>
+
+        <style>
+            #section1{
+                padding-top: 70px;
+                height: 700px;
+                color: white;
+                background-color: orange;
+            }
+
+            #section2{
+                padding-top: 70px;
+                height: 700px;
+                color: white;
+                background-color: green;
+            }
+
+            #section3{
+                padding-top: 70px;
+                height: 700px;
+                color: white;
+                background-color: blue;
+            }
+        </style>
+    </head>
+
+    <body data-spy="scroll" data-target="#mynav" data-offset="60">
+
+        <nav id="mynav" class="navbar navbar-inverse navbar-fixed-top">
+            <div class="container-fluid">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#mycollapsenav">
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="#">My Site</a>
+                </div>
+
+                <div class="collapse navbar-collapse" id="mycollapsenav">
+                    <ul class="nav navbar-nav">
+                        <li><a href="#section1">About Us</a></li>
+                        <li><a href="#section2">Our Mission</a></li>
+                        <li><a href="#section3">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container-fluid" id="section1">
+            <h1>About Us</h1>
+            <h3>Welcome to our page</h3>
+            <h5>“We are passionate about delivering quality products and exceptional service. Our mission is to make your experience simple, enjoyable, and trustworthy. With a focus on innovation and customer satisfaction, we aim to bring the best solutions to your doorstep.”</h5>
+        </div><br><br>
+
+        <div class="container-fluid" id="section2">
+            <h1>Our Mission</h1>
+            <h5>“Our mission is to serve our customers with dedication, integrity, and innovation. We strive to provide products and services that not only meet but exceed expectations, creating lasting value and trust. Through continuous improvement, creativity, and a focus on customer satisfaction, we aim to make a positive impact on the communities we serve and grow together with our customers.”</h5>
+        </div><br><br>
+
+        <div class="container-fluid" id="section3">
+            <h1>Contact</h1>
+            <h5>“Have a question or need assistance? We’re here to help! Reach out to us anytime through our contact form, email, or phone, and our team will get back to you as soon as possible.”</h5>
+            <ul>
+                <li>Email - coding@gmail.com</li>
+                <li>Phone - 012 345 6789</li>
+            </ul>
+        </div>
+
+        <div style="height: 300px;"></div>
+        
+    </body>
+</html>
